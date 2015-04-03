@@ -3,7 +3,7 @@ Compiling
 Compiling edb is generally quite simple. edb currently depends on the following packages:
 
 * [Qt](http://www.qt.io/) >= 4.6
-* [http://boost.org](Boost) >= 1.35
+* [Boost](http://boost.org) >= 1.35
 
 Many distributions already have packages that satisfy these.
 
