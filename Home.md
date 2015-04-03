@@ -14,26 +14,27 @@
 * [[Symbols]]
 * [[Expressions]]
 
-# Default Plugins
+# Plugins
+
+## Default Plugins
 * Analyzer
+* Assembler
+* BinaryInfo
 * BinarySearcher
 * Bookmarks
-* BreakpointManager
-* CheckVersion
-* DebuggerCore
-* DumpState
-* BinaryInfo
-* Environment
+* BreakpointManager                                                                                                                                                                             
+* CheckVersion                                                                                                                                                                                  
+* DebuggerCore                                                                                                                                                                                  
+* DumpState                                                                                                                                                                                     
 * FunctionFinder
 * HardwareBreakpoints
 * HeapAnalyzer
 * OpcodeSearcher
-* OpenFiles
+* ProcessProperties
+* ROPTool
 * References
-* StringSearcher
 * SymbolViewer
-* Writing Your Own
+
+## Writing Your Own
 
 # Known Issues/TODO
-
-Please see bugs.codef00.com for all outstanding bugs and wishlist items. Also, feel free to email me directly. I will try to respond with in a timely fashion.
