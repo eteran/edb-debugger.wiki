@@ -2,8 +2,8 @@ Compiling
 
 Compiling edb is generally quite simple. edb currently depends on the following packages:
 
-* Qt >= 4.6
-* boost >= 1.35
+* [Qt](http://www.qt.io/) >= 4.6
+* [http://boost.org](Boost) >= 1.35
 
 Many distributions already have packages that satisfy these.
 
@@ -20,4 +20,4 @@ If you are planning on doing a `make install`, you likely want to specify the de
     $ qmake -makefile DEFAULT_PLUGIN_PATH="/usr/lib/edb/"
     $ make
 
-For installation information, see [[installing]]
+For installation information, see [[Installing]]
