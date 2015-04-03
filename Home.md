@@ -36,5 +36,3 @@
 * SymbolViewer
 
 ## Writing Your Own
-
-# Known Issues/TODO
