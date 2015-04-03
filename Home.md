@@ -12,8 +12,7 @@
 * Attach To Process Window
 * Configuration
 * Generating Symbols
-* Expressions
-* Plugins
+* [[Expressions]]
 
 # Default Plugins
 * Analyzer
