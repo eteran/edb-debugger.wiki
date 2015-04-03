@@ -11,7 +11,7 @@
 * Memory Regions Window
 * Attach To Process Window
 * Configuration
-* Generating Symbols
+* [[Symbols]]
 * [[Expressions]]
 
 # Default Plugins
