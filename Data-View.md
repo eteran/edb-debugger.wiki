@@ -1,6 +1,6 @@
 ![Screenshot](https://raw.githubusercontent.com/eteran/edb-debugger/master/doc/img/edb_data.png)
 
-The data dump tab is a general hex decimal data viewer. It is very similar to the [[Stack View]]
+The data dump tab is a general hex decimal data viewer. It is very similar to the [[Stack View]].
 
 If you need to look at more than one region at a time, You may create new tabs by clicking the blue plus sign in the upper left corner. The new tab will be a duplicate of the currently active one. Likewise, the orange x in the upper right will remove the currently active tab.
 
