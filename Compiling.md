@@ -2,6 +2,7 @@ Compiling
 
 Compiling edb is generally quite simple. edb currently depends on the following packages:
 
+* [GCC](http://gcc.gnu.org) >= 4.6 (Perhaps older will work as well, haven't tried)
 * [Qt](http://www.qt.io/) >= 4.6
 * [Boost](http://boost.org) >= 1.35
 
