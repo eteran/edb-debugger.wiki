@@ -54,3 +54,14 @@ For macros use `ALL_UPPER_CASE` names with underscores separating words. For non
 
 	MyClass::~MyClass() {
 	}
+
+	void MyClass::some_method() {
+		switch(value_) {
+		case 1:
+			std::cout << "Hello World\n";
+			break;
+		default:
+			std::cout << "Another Value\n";
+			break;
+		}
+	}
