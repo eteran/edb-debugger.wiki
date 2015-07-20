@@ -10,7 +10,7 @@ Or you can simply just put in `ebx` if you want to goto the address contained in
 
 **Note**: the dereference operator results in a DWORD on i386 machines and a QWORD on x86-64 machines. You may not use `byte ptr`, `word ptr`, `dword ptr`, or `qword ptr` like you can in Intel ASM syntax, it is always treated as a pointer to default width for the architecture. If you need to only use part of the result of the dereference, then you use use bitmasking with the `AND` and `SHIFT` operators (`&`, `<<`, `>>`).
 
-**Also Note**: Because numerical constants in expressions work like they do in C things like `bf0213f3` will no longer default to hex and will in fact be an error. Just like in C, you must prefix your hex numbers with `0x` (ex: `0xbf0213f3`).
+**Also Note**: Because numerical constants in expressions work like they do in C, unlike some other tools, things such as`bf0213f3` will not be treated as hex and will in fact be an error. Just like in C, you must prefix your hex numbers with `0x` (ex: `0xbf0213f3`).
 
 **Also Note**: It is perfectly legal to nest dereferences as you could nest parens, so expressions like this are fine: `[[ebx]]` assuming that `ebx` is a pointer to a pointer to data :).
 
