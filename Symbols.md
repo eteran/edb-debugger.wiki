@@ -1,7 +1,9 @@
 
-The current version of edb will auto generate symbols as long as a symbol directory is specified in the preferences. However, you may still generate them manually as needed.
+The current version of edb will auto generate symbols as long as a symbol directory is specified in the preferences.
 
-In order to have edb take advantage of certain features, it will need some symbol maps to work with. The easiest way to create these is set the symbol directory and let edb generate them for you. However, if you have a requirement to create them manually, you can run edb with the `--symbols` flag, here's an example:
+---
+
+However, you may still generate them manually as needed. In order to have edb take advantage of certain features, it will need some symbol maps to work with. The easiest way to create these is set the symbol directory and let edb generate them for you. However, if you have a requirement to create them manually, you can run edb with the `--symbols` flag, here's an example:
 
     $ ./edb --symbols /lib/libc.so.6 > symbols/libc.so.6.map
 
