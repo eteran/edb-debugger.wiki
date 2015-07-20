@@ -28,11 +28,7 @@ For macros use `ALL_UPPER_CASE` names with underscores separating words. For non
 
 ## Examples
 
-	#define MY_MACRO 42
-	namespace {
-	const int TheMeaningOfEverything = 42;
-	}
-
+	// MyClass.h
 	class MyClass {
 	public:
 		MyClass();
@@ -44,3 +40,11 @@ For macros use `ALL_UPPER_CASE` names with underscores separating words. For non
 	private:
 		int value_;
 	};
+
+---
+
+	// MyClass.cpp
+	#define MY_MACRO 42
+	namespace {
+	const int TheMeaningOfEverything = 42;
+	}
