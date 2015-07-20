@@ -1,4 +1,4 @@
-When working in a group environment, it is important to have a consistent style. Here are some general guide lines.
+When working in a group environment, it is important to have a consistent style. Here are some general guide lines. Since the style has evolved over time, there are violations in the current code base. We will try to make things more consistent over time.
 
 ## C++ Version
 
@@ -8,8 +8,39 @@ edb is built using C++11. Any feature which is well supported by gcc, clang and 
 
 Tabs have a size of 4 spaces. As a general rule of thumb, tabs are used for indenting, spaces are used for alignment. In simple terms, a tab may be preceded by either nothing or a tab.
 
-## Brackets
+## Braces
 
-It is preferred to always use brackets. The only exception is for conditionals so simple that they can go on the same line.
+It is preferred to always use braces. The only exception is for conditionals so simple that they can go on the same line. The "One True Brace" style is used, braces are not cause for a newline.
+
+## Namespaces
+
+Use anonymous namespaces for `private` `static` data and functions. Namespaces should not be cause for an indent.
+
+## Constants
+
+For macros use `ALL_UPPER_CASE` names with underscores separating words. For non macros use `CamelCase`. When possible, prefer non-macros.
+
+## Classes
+
+* Classes should be named using `CamelCase`. Additionally, Acronyms should not be all caps. For example, the class `Http` instead of `HTTP`.
+
+* The order of accessibility types is `public`, `protected`, `private`. But feel free to use several of each to divide up things logically.
 
 ## Examples
+
+#define MY_MACRO 42
+namespace {
+const int TheMeaningOfEverything = 42;
+}
+
+class MyClass {
+public:
+    MyClass();
+    ~MyClass();
+
+public:
+    void some_method();
+
+private:
+    int value_;
+};
