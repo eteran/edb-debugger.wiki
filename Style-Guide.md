@@ -48,3 +48,9 @@ For macros use `ALL_UPPER_CASE` names with underscores separating words. For non
 	namespace {
 	const int TheMeaningOfEverything = 42;
 	}
+
+	MyClass::MyClass() : value_(TheMeaningOfEverything) {
+	}
+
+	MyClass::~MyClass() {
+	}
