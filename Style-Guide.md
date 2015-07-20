@@ -28,19 +28,19 @@ For macros use `ALL_UPPER_CASE` names with underscores separating words. For non
 
 ## Examples
 
-#define MY_MACRO 42
-namespace {
-const int TheMeaningOfEverything = 42;
-}
+	#define MY_MACRO 42
+	namespace {
+	const int TheMeaningOfEverything = 42;
+	}
 
-class MyClass {
-public:
-    MyClass();
-    ~MyClass();
+	class MyClass {
+	public:
+		MyClass();
+		~MyClass();
 
-public:
-    void some_method();
+	public:
+		void some_method();
 
-private:
-    int value_;
-};
+	private:
+		int value_;
+	};
