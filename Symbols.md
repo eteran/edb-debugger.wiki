@@ -2,11 +2,11 @@ In order to have edb take advantage of certain features, it will need some symbo
 
 ---
 
-However, you may still generate them manually as needed. The easiest way to create these is set the symbol directory and let edb generate them for you. However, if you have a requirement to create them manually, you can run edb with the `--symbols` flag, here's an example:
+The easiest way to create these is set the symbol directory and let edb generate them for you, but if you happen to have a requirement to create them manually, you can run edb with the `--symbols` flag, here's an example:
 
     $ ./edb --symbols /lib/libc.so.6 > symbols/libc.so.6.map
 
-The name of the symbol file IS IMPORTANT, a quick and dirty way to get all symbols from existing libraries on your system would be like this:
+The name of the symbol file **IS IMPORTANT**, a quick and dirty way to get all symbols from existing libraries on your system would be like this:
 
     $ for i in $(ls /lib/*.so* /usr/lib/*.so*); do ./edb --symbols $i > symbols/$(basename $i).map; done
 
