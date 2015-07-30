@@ -1,4 +1,3 @@
-Compiling
 
 Compiling edb is generally quite simple. edb currently depends on the following packages:
 
