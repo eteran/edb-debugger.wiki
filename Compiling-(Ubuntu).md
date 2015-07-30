@@ -1,4 +1,4 @@
-For Ubuntu 13.10:
+For Ubuntu 13.10
 ================
 
     sudo apt-get install build-essential
