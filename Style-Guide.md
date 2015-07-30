@@ -10,7 +10,17 @@ Tabs have a size of 4 spaces. As a general rule of thumb, tabs are used for inde
 
 ## Braces
 
-It is preferred to always use braces. The only exception is for conditionals so simple that they can go on the same line. The "One True Brace" style is used, braces are not cause for a newline.
+It is preferred to always use braces. The only exception is for conditionals that are so simple that they can go on the same line, and have no else clause. The "One True Brace" style is used, braces are not cause for a newline. Here's some examples:
+
+    void myFunction() {
+        if(cond) {
+            // some code
+        }
+
+        if(cond2) x = 10;
+    }
+
+
 
 ## Namespaces
 
