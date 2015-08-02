@@ -12,6 +12,6 @@ For Ubuntu 15.04
      qt5-default
     qmake -makefile DEFAULT_PLUGIN_PATH="/usr/local/lib64/edb/"
     NJOBS=$(getconf _NPROCESSORS_ONLN)
-    make -j"${NJOBS:-3}
+    make -j"${NJOBS:-3}"
     ./edb
     # sudo make INSTALL_ROOT=/usr/local/ install
