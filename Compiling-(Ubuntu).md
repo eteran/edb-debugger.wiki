@@ -1,6 +1,10 @@
 For Ubuntu 15.04
 ================
 
+    # if building from git source, make sure you used --recursive:
+    #   git clone --recursive git@github.com:eteran/edb-debugger.git
+    # otherwise you will get non-obvious errors, like missing #include files.
+
     sudo apt-get install build-essential \
      libboost-dev \
      libqt5xmlpatterns5-dev \
