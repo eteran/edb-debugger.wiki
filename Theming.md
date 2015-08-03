@@ -35,7 +35,7 @@ You may omit any property, which will yield the default value look for that prop
   
 `foreground` and `background` are colors, this is a string which can be 
 anything you can pass to a `QColor(const char *)` constructor. So, it can 
-take named constants such as "green" or hex color codes like `"#00ff00"`, 
+take named constants such as `"green"` or hex color codes like `"#00ff00"`, 
 the special value, `"transparent"` is also allowed.  See the Qt documentation for 
 the full details.
   
