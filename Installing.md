@@ -1,4 +1,3 @@
-Installing
 
 Basic installation is simple, you may run
 
