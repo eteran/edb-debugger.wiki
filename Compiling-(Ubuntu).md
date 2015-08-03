@@ -1,5 +1,5 @@
 
-*Note*: If you prefer to use multiple cores when building, you can use the following instead of just `make`.
+**Note**: If you prefer to use multiple cores when building, you can use the following instead of just `make`.
 
         NJOBS=$(getconf _NPROCESSORS_ONLN)
         make -j"${NJOBS:-3}"
