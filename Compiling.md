@@ -17,7 +17,7 @@ This will build the debugger along with all plugins I have written. On certain s
 If you are planning on doing a `make install`, you likely want to specify the default plugin path, here's how you would do that.
 
 
-    $ qmake -makefile DEFAULT_PLUGIN_PATH="/usr/lib/edb/"
+    $ qmake -makefile DEFAULT_PLUGIN_PATH="/usr/local/lib/edb/"
     $ make
 
 For installation information, see [[Installing]]
