@@ -13,10 +13,10 @@ For Ubuntu 15.04
         libqt5xmlpatterns5-dev \
         qtbase5-dev \
         qt5-default
-        qmake -makefile DEFAULT_PLUGIN_PATH="/usr/local/lib64/edb/"
-        make
-        ./edb
-        # sudo make INSTALL_ROOT=/usr/local/ install
+    qmake -makefile DEFAULT_PLUGIN_PATH="/usr/local/lib64/edb/"
+    make
+    ./edb
+    # sudo make INSTALL_ROOT=/usr/local/ install
 
 
 For Ubuntu 13.10
