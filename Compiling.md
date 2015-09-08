@@ -1,3 +1,4 @@
+If compiling from a git clone, please be sure to clone correctly by following the instructions found on the [[Cloning]] page.
 
 Compiling edb is generally quite simple. edb currently depends on the following packages:
 
