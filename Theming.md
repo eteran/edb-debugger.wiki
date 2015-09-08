@@ -1,6 +1,6 @@
 There is no UI for modifying themes (yet), but you can set them up in the 
 config file (`~/.config/codef00.com/edb.conf`) manually. Basically there is 
-a "[Theme]" section which gets read on startup (a change will need a restart 
+a "`[Theme]`" section which gets read on startup (a change will need a restart 
 to take effect). In this section there are many settings that effect the look 
 of the disassembly which looks like this:
 
