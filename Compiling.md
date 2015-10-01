@@ -2,10 +2,12 @@ If compiling from a git clone, please be sure to clone correctly by following th
 
 Compiling edb is generally quite simple. edb currently depends on the following packages:
 
-* [GCC](http://gcc.gnu.org) >= 4.6 (Perhaps older will work as well, haven't tried)
-* [Qt](http://www.qt.io/) >= 4.6
-* [Boost](http://boost.org) >= 1.35
-* [Capstone](http://www.capstone-engine.org/) >= 3.0
+Dependency                                  | Version Required
+------------------------------------------- | ----------------
+[GCC](http://gcc.gnu.org)                   | >= 4.6 (Perhaps older will work as well, haven't tried)
+[Qt](http://www.qt.io/)                     | >= 4.6
+[Boost](http://boost.org)                   | >= 1.35
+[Capstone](http://www.capstone-engine.org/) | >= 3.0
 
 Many distributions already have packages that satisfy these.
 
