@@ -1,10 +1,5 @@
 
-**Note**: If you prefer to use multiple cores when building, you can use the following instead of just `make`.
-
-        NJOBS=$(getconf _NPROCESSORS_ONLN)
-        make -j"${NJOBS:-3}"
-
-For Ubuntu 15.04
+For Ubuntu >= 13.10
 ================
 
     sudo apt-get install \
@@ -14,22 +9,17 @@ For Ubuntu 15.04
         qtbase5-dev \
         qt5-default
 
-    qmake -makefile DEFAULT_PLUGIN_PATH="/usr/local/lib64/edb/"
-    make
-    ./edb
-    # sudo make INSTALL_ROOT=/usr/local/ install
+From here, there are two paths:
 
+1. run from the build directory
 
-For Ubuntu 13.10
-================
+        qmake
+        make
+        ./edb
 
-    sudo apt-get install \
-        build-essential \
-        libboost1.54-dev \
-        libqt5xmlpatterns5-dev \
-        qtbase5-dev \
-        qt5-default
+2. install system wide
 
-    qmake
-    make
-    ./edb
+        qmake -makefile DEFAULT_PLUGIN_PATH="/usr/local/lib64/edb/"
+        make
+        sudo make INSTALL_ROOT=/usr/local/ install
+        edb
