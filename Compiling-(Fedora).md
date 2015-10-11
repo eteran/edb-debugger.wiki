@@ -1,3 +1,5 @@
+If you would like to install system wide instead of running from the build directory, please read [[Installing]]
+
 For Fedora 21
 ================
 
