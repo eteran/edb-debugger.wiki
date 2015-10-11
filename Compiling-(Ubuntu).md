@@ -1,4 +1,6 @@
 
+If you would like to install system wide instead of running from the build directory, please read [[Installing]]
+
 For Ubuntu >= 13.10
 ================
 
@@ -9,17 +11,6 @@ For Ubuntu >= 13.10
         qtbase5-dev \
         qt5-default
 
-From here, there are two paths:
-
-1. run from the build directory
-
-        qmake
-        make
-        ./edb
-
-2. install system wide
-
-        qmake -makefile DEFAULT_PLUGIN_PATH="/usr/local/lib64/edb/"
-        make
-        sudo make INSTALL_ROOT=/usr/local/ install
-        edb
+    qmake
+    make
+    ./edb
