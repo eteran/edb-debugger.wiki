@@ -4,6 +4,14 @@ If you would like to install system wide instead of running from the build direc
 For Ubuntu >= 13.10
 ================
 
+    # install Capstone 3.0.4
+    git clone --depth=50 --branch=3.0.4 https://github.com/aquynh/capstone.git
+    pushd capstone
+    ./make.sh
+    sudo ./make.sh install
+    popd
+
+    # build and run edb
     sudo apt-get install \
         build-essential \
         libboost-dev \
