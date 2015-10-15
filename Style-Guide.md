@@ -6,7 +6,7 @@ edb is built using C++11. Any feature which is well supported by gcc, clang and 
 
 ## Tabs
 
-Tabs have a size of 4 spaces. As a general rule of thumb, tabs are used for indenting, spaces are used for alignment. In simple terms, a tab may be preceded by either nothing or a tab.
+Tabs have a size of `4` spaces. As a general rule of thumb, tabs are used for indenting, spaces are used for alignment. In simple terms, a tab may be preceded by either nothing or a tab.
 
 ## Braces
 
