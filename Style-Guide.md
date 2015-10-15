@@ -36,6 +36,10 @@ For macros use `ALL_UPPER_CASE` names with underscores separating words. For non
 
 * The order of accessibility types is `public`, `protected`, `private`. But feel free to use several of each to divide up things logically.
 
+## Class Member Variables
+
+* member variables should have a `_` suffix so they are easily distinguishable from other variables. This has the additional benefit of avoid variable shadowing and almost all need to use `this->` explicitly.
+
 ## Examples
 
 	// MyClass.h
