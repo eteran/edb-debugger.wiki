@@ -40,6 +40,21 @@ For macros use `ALL_UPPER_CASE` names with underscores separating words. For non
 
 * member variables should have a `_` suffix so they are easily distinguishable from other variables. This has the additional benefit of avoid variable shadowing and almost all need to use `this->` explicitly.
 
+## Variable scope
+
+* Limit the scope of variables as much as possible. When appropriate, create/initialize/test in one condition. This has the benefit of being more terse while being easier to read. Additionally, it prevents using the variable outside of the test as it will be limited to the conditional. This is especially useful for `dynamic_cast`
+
+    // GOOD
+    if(T *p = func()) {
+        // code that uses p
+    }
+
+    // BAD
+    T *p = func();
+    if(p) {
+        // code that uses p
+    }
+
 ## Examples
 
 	// MyClass.h
