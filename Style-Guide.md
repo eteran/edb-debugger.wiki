@@ -3,7 +3,6 @@ When working in a group environment, it is important to have a consistent style.
 
 NOTE: Because this is a work in progress, it is not being executed in the code base consistently yet.
 
-
 ### Header Files
 * ##### Self-contained Headers
 
@@ -29,9 +28,9 @@ NOTE: Because this is a work in progress, it is not being executed in the code b
     #endif
     ```
 
-
+* #### Inline Functions
+    Define functions inline only when they are small, say, 10 lines or less.
 * Forward Declarations
-* Inline Functions
 * Names and Order of Includes
 
 ### Scoping
