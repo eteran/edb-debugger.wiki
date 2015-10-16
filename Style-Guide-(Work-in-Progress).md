@@ -85,7 +85,7 @@ NOTE: Because this is a work in progress, it is not being executed in the code b
 * TODO Comments
 * Deprecation Comments
 
-Formatting
+### Formatting
 * Line Length
 * Non-ASCII Characters
 * Spaces vs. Tabs
