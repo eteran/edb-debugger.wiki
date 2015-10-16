@@ -6,15 +6,15 @@ NOTE: Because this is a work in progress, it is not being executed in the code b
 ### Header Files
 * ##### Self-contained Headers
 
-    Header files should be self-contained and end in .h. Files that are meant for textual inclusion, but are not headers, should end in .inc.
+    Header files should be self-contained and end in `.h`. Files that are meant for textual inclusion, but are not headers, should end in `.inc`.
 
     All header files should be self-contained. In other words, users and refactoring tools should not have to adhere to special conditions in order to include the header. Specifically, a header should have header guards, should include all other headers it needs, and should not require any particular symbols to be defined.
 
-    There are rare cases where a file is not meant to be self-contained, but instead is meant to be textually included at a specific point in the code. Examples are files that need to be included multiple times or platform-specific extensions that essentially are part of other headers. Such files should use the file extension .inc.
+    There are rare cases where a file is not meant to be self-contained, but instead is meant to be textually included at a specific point in the code. Examples are files that need to be included multiple times or platform-specific extensions that essentially are part of other headers. Such files should use the file extension `.inc`.
 
-    If a template or inline function is declared in a .h file, define it in that same file. The definitions of these constructs must be included into every .cc file that uses them, or the program may fail to link in some build configurations.
+    If a template or inline function is declared in a `.h` file, define it in that same file. The definitions of these constructs must be included into every `.cpp` file that uses them, or the program may fail to link in some build configurations.
 
-    As an exception, a function template that is explicitly instantiated for all relevant sets of template arguments, or that is a private member of a class, may be defined in the only .cpp file that instantiates the template.
+    As an exception, a function template that is explicitly instantiated for all relevant sets of template arguments, or that is a private member of a class, may be defined in the only `.cpp` file that instantiates the template.
 
 * #### The `#define` Guard
     All header files should have #define guards to prevent multiple inclusion. The format of the symbol name should be `<FILE>_H_` or `<FILE>_<YYYY><MM><DD>_H_`.
