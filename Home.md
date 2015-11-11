@@ -13,6 +13,7 @@
 * Configuration
 * [[Symbols]]
 * [[Expressions]]
+* [[Theming]]
 
 # Plugins
 
