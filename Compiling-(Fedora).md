@@ -19,7 +19,7 @@ For Fedora 21
 
     mkdir build
     cd build
-    cmake -DCMAKE_INSTALL_PREFIX=/usr/local/ ..
+    cmake ..
     make
     ./edb
 
