@@ -1,9 +1,16 @@
 
-Basic installation is simple, you may run
+The full build and install process is very straight forward:
 
-    $ make install
-Or if you would like to specify where things should go, you probably want to use something like this
+	$ mkdir build
+	$ cd build
+	$ cmake -DCMAKE_INSTALL_PREFIX=/usr/local/ ..
+	$ make
+	$ make install
+	$ edb
 
-    make INSTALL_ROOT=/usr/local/ install
 
-In which case the plugins will be installed in `/usr/local/lib/edb` and the binaries will be installed in `/usr/local/bin/`. Finally, if you are doing a make install, you probably want to specify a default plugin path, this is done during the `qmake` process, see [[Compiling]].
+By default, cmake will assign a value of `/usr/local` to `CMAKE_INSTALL_PREFIX`. So technically, the above parameter is redundant. However, if for example, you would like to change it to install in `/usr/`, simply change that line to read:
+
+    $ cmake -DCMAKE_INSTALL_PREFIX=/usr/ ..
+
+Plugins will also be installed relative to the prefix in an appropriate sub directory. For example, `/usr/lib64/edb` on 64 bit machines.
