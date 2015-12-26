@@ -16,6 +16,7 @@ For Fedora 21
     sudo yum install gcc
     sudo yum install gcc-c++
     sudo yum install boost-devel
+
     mkdir build
     cd build
     cmake -DCMAKE_INSTALL_PREFIX=/usr/local/ ..
