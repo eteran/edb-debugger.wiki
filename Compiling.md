@@ -21,15 +21,17 @@ Many distributions already have packages that satisfy these.
 
 Once you have Qt installed, it is as simple as
 
-    $ qmake
-    $ make
+	$ mkdir build
+	$ cd build
+	$ make
 
-This will build the debugger along with all plugins I have written. On certain systems your qmake make be named slightly differently, I've noticed that the Fedora Core RPMs name it `qmake-qt4`.
+This will build the debugger along with all included plugins. 
 
-If you are planning on doing a `make install`, you likely want to specify the default plugin path, here's how you would do that.
+If you are planning on doing a `make install`, you may want to control the installation prefix to use. In which case, you simply specify it to cmake.
 
-
-    $ qmake -makefile DEFAULT_PLUGIN_PATH="/usr/local/lib/edb/"
-    $ make
+	$ mkdir build
+	$ cd build
+	$ cmake -DCMAKE_INSTALL_PREFIX=/usr/local/ ..
+	$ make
 
 For installation information, see [[Installing]]
