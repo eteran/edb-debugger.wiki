@@ -5,7 +5,7 @@ The full build and install process is very straight forward:
 	$ cd build
 	$ cmake -DCMAKE_INSTALL_PREFIX=/usr/local/ ..
 	$ make
-	$ make install
+	$ sudo make install
 	$ edb
 
 
