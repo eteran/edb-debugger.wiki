@@ -19,7 +19,7 @@ Dependency                                  | Version Required
 
 Many distributions already have packages that satisfy these.
 
-Once you have Qt installed, it is as simple as
+Once you have the necessary dependencies installed, it is as simple as this:
 
 	$ mkdir build
 	$ cd build
