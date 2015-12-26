@@ -12,11 +12,11 @@ For Ubuntu >= 13.10
     popd
 
     # build and run edb
-    sudo apt-get install \
-        build-essential \
-        libboost-dev \
+    sudo apt-get install       \
+        build-essential        \
+        libboost-dev           \
         libqt5xmlpatterns5-dev \
-        qtbase5-dev \
+        qtbase5-dev            \
         qt5-default
 
     mkdir build
