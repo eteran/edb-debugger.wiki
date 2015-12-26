@@ -13,4 +13,4 @@ By default, cmake will assign a value of `/usr/local/` to `CMAKE_INSTALL_PREFIX`
 
     $ cmake -DCMAKE_INSTALL_PREFIX=/usr/ ..
 
-Plugins will also be installed relative to the prefix in an appropriate sub directory. For example, `/usr/local/lib64/edb` on 64 bit machines.
+Plugins will also be installed relative to the prefix in an appropriate sub directory. For example, `/usr/local/lib64/edb/` on 64 bit machines.
