@@ -21,6 +21,6 @@ For Ubuntu >= 13.10
 
     mkdir build
     cd build
-    cmake -DCMAKE_INSTALL_PREFIX=/usr/local/ ..
+    cmake ..
     make
     ./edb
