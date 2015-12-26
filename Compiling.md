@@ -23,6 +23,7 @@ Once you have Qt installed, it is as simple as
 
 	$ mkdir build
 	$ cd build
+	$ cmake ..
 	$ make
 
 This will build the debugger along with all included plugins. 
