@@ -19,6 +19,8 @@ For Ubuntu >= 13.10
         qtbase5-dev \
         qt5-default
 
-    qmake
+    mkdir build
+    cd build
+    cmake -DCMAKE_INSTALL_PREFIX=/usr/local/ ..
     make
     ./edb
