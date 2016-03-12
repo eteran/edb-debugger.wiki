@@ -13,6 +13,7 @@ For Ubuntu >= 13.10
 
     # build and run edb
     sudo apt-get install       \
+        cmake                  \
         build-essential        \
         libboost-dev           \
         libqt5xmlpatterns5-dev \
