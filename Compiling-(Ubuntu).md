@@ -21,6 +21,8 @@ For Ubuntu >= 13.10
     popd
 
     # build and run edb
+    git clone --recursive https://github.com/eteran/edb-debugger.git
+    cd edb-debugger
     mkdir build
     cd build
     cmake ..
