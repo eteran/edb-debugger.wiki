@@ -4,8 +4,7 @@ If you would like to install system wide instead of running from the build direc
 For Ubuntu >= 13.10
 ================
 
-
-    # build and run edb
+    # install dependancies
     sudo apt-get install       \
         cmake                  \
         build-essential        \
@@ -22,14 +21,6 @@ For Ubuntu >= 13.10
     popd
 
     # build and run edb
-    sudo apt-get install       \
-        cmake                  \
-        build-essential        \
-        libboost-dev           \
-        libqt5xmlpatterns5-dev \
-        qtbase5-dev            \
-        qt5-default
-
     mkdir build
     cd build
     cmake ..
