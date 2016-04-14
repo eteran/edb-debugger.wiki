@@ -22,7 +22,7 @@ For Fedora 21
     make
     ./edb
 
-## Notes: If you prefer, building with Qt5 is supported, in which case the following packages are required:
+### Note: If you prefer, building with Qt5 is supported, in which case the following packages are required:
 
 * qt5-qtbase-devel
 * qt5-qtxmlpatterns-devel
