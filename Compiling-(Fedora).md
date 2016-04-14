@@ -3,7 +3,7 @@ If you would like to install system wide instead of running from the build direc
 For Fedora 21
 ================
 
-    # install dependancies
+    # install dependancies (Qt4)
     sudo yum install qt-devel qt-config gcc gcc-c++ boost-devel cmake
 
     # install Capstone 3.0.4
@@ -22,3 +22,7 @@ For Fedora 21
     make
     ./edb
 
+## Notes: If you prefer, building with Qt5 is supported, in which case the following packages are required:
+
+* qt5-qtbase-devel
+* qt5-qtxmlpatterns-devel
