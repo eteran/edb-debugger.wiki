@@ -1,6 +1,29 @@
 
 If you would like to install system wide instead of running from the build directory, please read [[Installing]]
 
+For Ubuntu >= 15.10
+================
+
+    # install dependancies
+    sudo apt-get install       \
+        cmake                  \
+        build-essential        \
+        libboost-dev           \
+        libqt5xmlpatterns5-dev \
+        qtbase5-dev            \
+        qt5-default            \
+        libcapstone-dev
+
+    # build and run edb
+    git clone --recursive https://github.com/eteran/edb-debugger.git
+    cd edb-debugger
+    mkdir build
+    cd build
+    cmake ..
+    make
+    ./edb
+
+
 For Ubuntu >= 13.10
 ================
 
