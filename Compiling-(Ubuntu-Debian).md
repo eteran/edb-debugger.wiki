@@ -20,6 +20,7 @@ For Ubuntu >= 15.10
         libqt5xmlpatterns5-dev \
         qtbase5-dev            \
         qt5-default            \
+        libqt5svg5-dev         \
         libcapstone-dev
 
     # build and run edb
@@ -42,7 +43,8 @@ For Ubuntu >= 13.10
         libboost-dev           \
         libqt5xmlpatterns5-dev \
         qtbase5-dev            \
-        qt5-default
+        qt5-default            \
+        libqt5svg5-dev
 
     # install Capstone 3.0.4
     git clone --depth=50 --branch=3.0.4 https://github.com/aquynh/capstone.git
