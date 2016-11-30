@@ -1,6 +1,14 @@
 
 If you would like to install system wide instead of running from the build directory, please read [[Installing]]
 
+For Debian 8 (Jessie)
+================
+
+    #install dependancies
+    - sudo apt-get install libqt5svg5-dev libgvc6 pkg-config cmake
+
+    - And now follow Ubuntu >= 15.10 instructions
+
 For Ubuntu >= 15.10
 ================
 
