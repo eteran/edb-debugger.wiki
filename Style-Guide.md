@@ -9,3 +9,18 @@ Language Features
 -----------------
 
 edb is written using C++11. We may choose to move on to C++14 some time in the future, but for now, please stick to features that are provided by C++11 only. So long as a feature being used is well supported by both GCC and Clang, unless otherwise noted in the guide, it is acceptable to utilize it.
+
+Qt Version
+----------
+
+For now, we support both Qt4 and Qt5, so all code is expected to compile cleanly and function correctly against both Qt4 and Qt5 libraries.
+
+Warnings
+--------
+
+The goal is always to compile without warnings when built with `-std=c++11 -W -Wall -pedantic`.
+
+Portability
+-----------
+
+Code should be standards compliant and not use compiler extensions (exceptions can be made, but must be wrapped in compiler specific `#ifdef` blocks.
