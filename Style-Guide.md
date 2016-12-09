@@ -50,4 +50,4 @@ You may utilize a `using` directive at function scope if it makes the code more 
         B   y;
     };
 
-Due to ADL, if `B::swap` exists, it will be preferred over default `std::swap`.
+Due to ADL, if `B::swap` exists, it will be preferred over `std::swap`.
