@@ -24,3 +24,30 @@ Portability
 -----------
 
 Code should be standards compliant and not use compiler extensions (exceptions can be made, but must be wrapped in compiler specific `#ifdef` blocks.
+
+Namespace `using` directives
+----------------------------
+
+Note: C++11 introduced a syntax for type aliases which make use of the `using` keyword, this is **not** talking about those.
+
+**Never** place a namespace using directive in a header.  
+Prefer explicit namespace usage such as:  
+
+    std::string s;
+
+You may utilize a `using` directive at function scope if it makes the code more readable, and is actually recommended if this aids in ADL. The most common example of this, is with custom `swap` methods. For example:
+
+    class T {
+    public:
+        void swap(T &other) {
+            using std::swap;
+
+            swap(x, other.x);
+            swap(y, other.y);
+        }
+    private:
+        int x;
+        B   y;
+    };
+
+Due to ADL, if `B::swap` exists, it will be preferred over default `std::swap`.
