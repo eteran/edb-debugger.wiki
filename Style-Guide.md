@@ -30,7 +30,7 @@ Namespace `using` directives
 
 Note: C++11 introduced a syntax for type aliases which make use of the `using` keyword, this is **not** talking about those.
 
-**Never** place a namespace using directive in a header.  
+**Never** place a namespace `using` directive in a header.  
 Prefer explicit namespace usage such as:  
 
     std::string s;
