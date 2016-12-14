@@ -2,15 +2,14 @@
 If you would like to install system wide instead of running from the build directory, please read [[Installing]]. Note that the `libgraphviz-dev` dependency is optional.
 
 For Debian 8 (Jessie)
-================
+=====================
 
     # install dependancies
     - sudo apt-get install libqt5svg5-dev libgraphviz-dev pkg-config cmake
-
-    - And now follow Ubuntu >= 15.10 instructions
+    # And now follow Ubuntu >= 15.10 instructions
 
 For Ubuntu >= 15.10
-================
+===================
 
     # install dependancies
     sudo apt-get install       \
