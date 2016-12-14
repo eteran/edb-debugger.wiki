@@ -23,7 +23,7 @@ The goal is always to compile without warnings when built with `-std=c++11 -W -W
 Portability
 -----------
 
-Code should be standards compliant and not use compiler extensions (exceptions can be made, but must be wrapped in compiler specific `#ifdef` blocks.
+Code should be standards compliant and not use compiler extensions (exceptions can be made, but must be wrapped in compiler specific `#ifdef` blocks. Additionally, it should avoid undefined behavior at all time.
 
 Namespace `using` directives
 ----------------------------
