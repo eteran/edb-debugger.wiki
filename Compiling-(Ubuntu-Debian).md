@@ -20,6 +20,7 @@ For Ubuntu >= 15.10
         qtbase5-dev            \
         qt5-default            \
         libqt5svg5-dev         \
+        libgraphviz-dev        \
         libcapstone-dev
 
     # build and run edb
@@ -33,7 +34,7 @@ For Ubuntu >= 15.10
 
 
 For Ubuntu >= 13.10
-================
+===================
 
     # install dependancies
     sudo apt-get install       \
@@ -43,6 +44,7 @@ For Ubuntu >= 13.10
         libqt5xmlpatterns5-dev \
         qtbase5-dev            \
         qt5-default            \
+        libgraphviz-dev        \
         libqt5svg5-dev
 
     # install Capstone 3.0.4
