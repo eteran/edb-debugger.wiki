@@ -81,3 +81,27 @@ Use instead of `NULL` or `0`. However, when testing for "null-ness", it is recom
     }
 
 This is short and concise.
+
+Functions that return pointers (and similar)
+--------------------------------------------
+
+If you find yourself writing code like this:
+
+    T *p = func();
+    if(p) {
+        // ...
+    }
+It is better to place the variable declaration and assignment inside the if itself, like this:
+
+    if(T *p = func()) {
+        // ...
+    }
+This works especially well for chains of downcast tests. For example:
+
+    if(auto p = dynamic_cast<A*>(base)) {
+        // base is of type A* ...
+    } else if(auto p = dynamic_cast<B*>(base)) {
+        // base is of type B* ...
+    } else if(auto p = dynamic_cast<C*>(base)) {
+        // base is of type C* ...
+    }
