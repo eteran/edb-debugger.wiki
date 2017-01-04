@@ -51,3 +51,33 @@ You may utilize a `using` directive at function scope if it makes the code more 
     };
 
 Due to ADL, if `B::swap` exists, it will be preferred over `std::swap`.
+
+`auto` keyword
+----------------------------
+
+Use when the type is already obvious on the line of code. Additionally, since iterators all offer similar interfaces for use, and tend to have stupidly long names, auto is a good fit. Additionally, there are some functions which "make" a type (deducing type from template arguments to avoid explicit specification); auto is good for these as well.
+
+    auto it = c.begin();             // GOOD, works for any container and we all know that it's an iterator
+    auto p = new T();                // GOOD, we know p is of type T*, no need to write it twice
+    auto p = std::make_unique<T>();  // GOOD, we know p is of type std::unique_ptr<T>, no need to write it twice
+    auto p = std::make_shared<T>();  // GOOD, we know p is of type std::shared_ptr<T>, no need to write it twice
+    auto p = std::make_pair(1, 'A'); // GOOD, we know p is of type std::pair<int, char>, no need to write it twice 
+    auto x = static_cast<int>(y);    // GOOD, "int" is already obvious on this line, don't write it twice
+    auto f = []() { /* body */ };    // GOOD, stores the lambda function with no overhead (std::function has a runtime cost), and it isn't possible to know the "real" type of the lambda here.
+    auto x = func();                 // BAD, no clue what the type of x is without more context
+
+
+`nullptr` keyword
+-----------------
+
+Use instead of `NULL` or `0`. However, when testing for "null-ness", it is recommended to use boolean syntax such as this:
+
+    if(p) { 
+        // not null
+    }
+
+    if(!p) { 
+        // is null
+    }
+
+This is short and concise.
