@@ -6,9 +6,9 @@ For Debian 8 (Jessie)
 
     # install dependancies
     - sudo apt-get install libqt5svg5-dev libgraphviz-dev pkg-config cmake
-    # And now follow Ubuntu >= 15.10 instructions
+    # And now follow Ubuntu >= 13.10 instructions
 
-For Ubuntu >= 13.10
+For Ubuntu >= 15.10
 ===================
 
     # install dependancies
