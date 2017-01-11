@@ -4,14 +4,14 @@ If you would like to install system wide instead of running from the build direc
 For Debian 8 (Jessie)
 =====================
 
-    # install dependancies
+    # install dependencies
     - sudo apt-get install libqt5svg5-dev libgraphviz-dev pkg-config cmake
     # And now follow Ubuntu >= 13.10 instructions
 
 For Ubuntu >= 15.10
 ===================
 
-    # install dependancies
+    # install dependencies
     sudo apt-get install       \
         cmake                  \
         build-essential        \
@@ -36,7 +36,7 @@ For Ubuntu >= 15.10
 For Ubuntu >= 13.10
 ===================
 
-    # install dependancies
+    # install dependencies
     sudo apt-get install       \
         cmake                  \
         build-essential        \
