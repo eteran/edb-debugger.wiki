@@ -41,3 +41,4 @@ For Fedora 21
 
 * qt5-qtbase-devel
 * qt5-qtxmlpatterns-devel
+* qt5-qtsvg-devel
