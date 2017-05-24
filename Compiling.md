@@ -2,14 +2,14 @@ If compiling from a git clone, please be sure to clone correctly by following th
 
 Compiling edb is generally quite simple. edb currently depends on the following packages:
 
-####Tested Compilers
+#### Tested Compilers
 
 Compiler                                   | Version Test
 ------------------------------------------- | ----------------
 [GCC](http://gcc.gnu.org)                   | >= 4.8 
 [Clang](http://clang.llvm.org/)             | >= 3.4 
 
-####Dependencies
+#### Dependencies
 
 Dependency                                  | Version Required
 ------------------------------------------- | ----------------
