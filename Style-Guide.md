@@ -13,7 +13,7 @@ edb is written using C++11. We may choose to move on to C++14 some time in the f
 Qt Version
 ----------
 
-For now, we support both Qt4 and Qt5, so all code is expected to compile cleanly and function correctly against both Qt4 and Qt5 libraries.
+For now, we support both Qt4 and Qt5, so all code is expected to compile cleanly and function correctly against both Qt4 and Qt5 libraries. There is a plan to switch to exclusively Qt5 at some point after a "major release", but the milestones for this have not been decided.
 
 Warnings
 --------
@@ -46,11 +46,11 @@ You may utilize a `using` directive at function scope if it makes the code more 
             swap(y, other.y);
         }
     private:
-        int x;
-        B   y;
+        int  x;
+        N::B y;
     };
 
-Due to ADL, if `B::swap` exists, it will be preferred over `std::swap`.
+Due to ADL, if `N::swap` exists, it will be preferred over `std::swap` when swapping `y`.
 
 `auto` keyword
 ----------------------------
@@ -70,7 +70,7 @@ Use when the type is already obvious on the line of code. Additionally, since it
 `nullptr` keyword
 -----------------
 
-Use instead of `NULL` or `0`. However, when testing for "null-ness", it is recommended to use boolean syntax such as this:
+Use `nullptr` instead of `NULL` or `0`. However, when testing for "null-ness", it is recommended to use boolean syntax such as this:
 
     if(p) { 
         // not null
@@ -105,3 +105,42 @@ This works especially well for chains of downcast tests. For example:
     } else if(auto p = dynamic_cast<C*>(base)) {
         // base is of type C* ...
     }
+
+Braces & Newlines
+--------------------------------------------
+
+The preferred way, is similar K&R style, which is to put the opening brace last on the line, and put the closing brace first (This applies to all blocks (if, switch, for, while, do) including function and class definitions):
+
+    void f(int x, int y) {
+        if(x) {
+            // ...
+        }
+
+        switch(y) {
+        case 1:
+            // ...
+            break;
+        default:
+            // ...
+            break;
+        }
+
+        do {
+            body of do-loop
+        } while (condition);
+    }
+
+Spacing around operators
+--------------------------------------------
+
+To maximize readability, the following rules apply:
+
+Unary operators should have no space between it and its operand
+Binary operators should have space on both sides.
+
+    -- x;          // BAD
+    x ++;          // BAD
+    a=b+c*10;      // BAD
+    --x;           // GOOD
+    x++;           // GOOD
+    a = b + c * 10 // GOOD
