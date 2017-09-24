@@ -34,7 +34,7 @@ For Fedora 21
 ================
 
     # install dependancies
-    sudo yum install qt-devel qt-config gcc gcc-c++ boost-devel cmake
+    sudo yum install make automake qt5-qtbase-devel qt5-qtxmlpatterns-devel qt5-qtsvg-devel gcc gcc-c++ boost-devel cmake capstone-devel
 
     # install Capstone 3.0.4
     git clone --depth=50 --branch=3.0.4 https://github.com/aquynh/capstone.git
