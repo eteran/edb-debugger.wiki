@@ -19,7 +19,7 @@ For Fedora 23
 ================
 
     # install dependancies
-    sudo dnf install qt-devel qt-config gcc gcc-c++ boost-devel cmake capstone-devel
+    sudo dnf install make automake qt5-qtbase-devel qt5-qtxmlpatterns-devel qt5-qtsvg-devel gcc gcc-c++ boost-devel cmake capstone-devel
 
     # build and run edb
     git clone --recursive https://github.com/eteran/edb-debugger.git
@@ -51,9 +51,3 @@ For Fedora 21
     cmake ..
     make
     ./edb
-
-### Note: If you prefer, building with Qt5 is supported, in which case the following packages are required:
-
-* qt5-qtbase-devel
-* qt5-qtxmlpatterns-devel
-* qt5-qtsvg-devel
