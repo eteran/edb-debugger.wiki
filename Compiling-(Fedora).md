@@ -1,5 +1,20 @@
 If you would like to install system wide instead of running from the build directory, please read [[Installing]]
 
+For Fedora 26
+================
+
+    # install dependancies
+    sudo dnf install qt5-devel gcc gcc-c++ boost-devel cmake capstone-devel
+
+    # build and run edb
+    git clone --recursive https://github.com/eteran/edb-debugger.git
+    cd edb-debugger
+    mkdir build
+    cd build
+    cmake ..
+    make
+    ./edb
+
 For Fedora 23
 ================
 
