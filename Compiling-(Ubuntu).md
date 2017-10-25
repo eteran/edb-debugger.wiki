@@ -25,6 +25,7 @@ For Ubuntu >= 15.10
     make
     ./edb
 
+When you already had edb installed system wide, you will probably get SIGSEGV from the newly build one, please see https://github.com/eteran/edb-debugger/issues/516
 
 For Ubuntu >= 13.10
 ===================
