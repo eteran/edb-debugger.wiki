@@ -8,12 +8,7 @@ Here you will find the style guide for edb. If you are considering submitting a 
 Language Features
 -----------------
 
-edb is written using C++11. We may choose to move on to C++14 some time in the future, but for now, please stick to features that are provided by C++11 only. So long as a feature being used is well supported by both GCC and Clang, unless otherwise noted in the guide, it is acceptable to utilize it.
-
-Qt Version
-----------
-
-For now, we support both Qt4 and Qt5, so all code is expected to compile cleanly and function correctly against both Qt4 and Qt5 libraries. There is a plan to switch to exclusively Qt5 at some point after a "major release", but the milestones for this have not been decided.
+edb is written using C++14. We may choose to move on to C++14 some time in the future, but for now, please stick to features that are provided by C++14 only. So long as a feature being used is well supported by both GCC and Clang, unless otherwise noted in the guide, it is acceptable to utilize it.
 
 Warnings
 --------
@@ -35,7 +30,7 @@ Prefer explicit namespace usage such as:
 
     std::string s;
 
-You may utilize a `using` directive at function scope if it makes the code more readable, and is actually recommended if this aids in ADL. The most common example of this, is with custom `swap` methods. For example:
+You may utilize a `using` directive at function scope if it makes the code more readable, and is actually recommended if this aids in ADL. The most common example of this is with custom `swap` methods. For example:
 
     class T {
     public:
@@ -55,7 +50,7 @@ Due to ADL, if `N::swap` exists, it will be preferred over `std::swap` when swap
 `auto` keyword
 ----------------------------
 
-Use when the type is already obvious on the line of code. Additionally, since iterators all offer similar interfaces for use, and tend to have stupidly long names, auto is a good fit. Additionally, there are some functions which "make" a type (deducing type from template arguments to avoid explicit specification); auto is good for these as well.
+Use when the type is already obvious on the line of code. Additionally, since iterators all offer similar interfaces for use, and tend to have stupidly long names, auto is a good fit. Additionally, there are some functions which "make" a type (deducing the type from template arguments to avoid explicit specification); auto is good for these as well.
 
     auto it = c.begin();             // GOOD, works for any container and we all know that it's an iterator
     auto p = new T();                // GOOD, we know p is of type T*, no need to write it twice
