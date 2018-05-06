@@ -4,16 +4,11 @@ Compiling edb is generally quite simple. edb currently depends on the following 
 
 #### Tested Compilers
 
-Compiler                                   | Version Test
-------------------------------------------- | ----------------
-[GCC](http://gcc.gnu.org)                   | >= 4.8 
-[Clang](http://clang.llvm.org/)             | >= 3.4 
-
 #### Dependencies
 
 Dependency                                  | Version Required
 ------------------------------------------- | ----------------
-[Qt](http://www.qt.io/)                     | >= 4.6
+[Qt](http://www.qt.io/)                     | >= 5.0
 [Boost](http://boost.org) (Headers Only)    | >= 1.35
 [Capstone](http://www.capstone-engine.org/) | >= 3.0
 [Graphviz](http://www.graphviz.org/)        | >= 2.38.0 (Optional)
