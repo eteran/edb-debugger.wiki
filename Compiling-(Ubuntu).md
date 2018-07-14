@@ -14,7 +14,9 @@ For Ubuntu >= 15.10
         qt5-default            \
         libqt5svg5-dev         \
         libgraphviz-dev        \
-        libcapstone-dev
+        libcapstone-dev        \
+        pkg-config
+
 
     # build and run edb
     git clone --recursive https://github.com/eteran/edb-debugger.git
