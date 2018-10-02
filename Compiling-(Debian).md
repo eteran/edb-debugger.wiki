@@ -2,6 +2,7 @@
 If you would like to install system wide instead of running from the build directory, please read [[Installing]]. Note that the `libgraphviz-dev` dependency is optional.
 
 For Debian 9 (Stretch)
+======================
 
     # install dependencies
     sudo apt-get install       \
