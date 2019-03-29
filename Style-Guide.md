@@ -13,7 +13,7 @@ edb is written using C++14. We may choose to move on to C++17 some time in the f
 Warnings
 --------
 
-The goal is always to compile without warnings when built with `-std=c++11 -W -Wall -pedantic`.
+The goal is always to compile without warnings when built with `-std=c++14 -W -Wall -pedantic`.
 
 Portability
 -----------
