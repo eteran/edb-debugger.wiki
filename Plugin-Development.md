@@ -39,9 +39,7 @@ MyPlugin.h
         // some requisite meta-data
         Q_OBJECT
         Q_INTERFACES(IPlugin)
-    #if QT_VERSION >= 0x050000
         Q_PLUGIN_METADATA(IID "edb.IPlugin/1.0");
-    #endif
         Q_CLASSINFO("author", "Evan Teran");
         Q_CLASSINFO("url", "https://github.com/eteran");
     
@@ -75,8 +73,7 @@ MyPlugin.cpp
     MyPlugin::MyPlugin() : menu_(nullptr) {
     }
     
-    MyPlugin::~MyPlugin() {
-    }
+    MyPlugin::~MyPlugin() = default;
     
     QMenu *MyPlugin::menu(QWidget *parent = 0) {
         if(!menu_) {
@@ -89,12 +86,7 @@ MyPlugin.cpp
     void MyPlugin::show_menu() {
         QMessageBox::information(0, tr("Hello World"), tr("My First Plugin"));
     }
-    
-    // make sure that the plugin is properly exported for Qt4
-    #if QT_VERSION < 0x050000
-    Q_EXPORT_PLUGIN2(MyPlugin, MyPlugin);
-    #endif
-    
+      
     }
     
 
