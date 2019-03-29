@@ -44,17 +44,17 @@ MyPlugin.h
         Q_CLASSINFO("url", "https://github.com/eteran");
     
     public:
-        MyPlugin();
-        virtual ~MyPlugin() override;
+        MyPlugin() = defgault;
+        virtual ~MyPlugin() override = default;
     
     public:
         virtual QMenu *menu(QWidget *parent = 0);
     
     public Q_SLOTS:
-        void show_menu();
+        void showMenu();
     
     private:
-        QMenu *menu_;
+        QMenu *menu_ = nullptr;
     };
     
     }
@@ -69,21 +69,16 @@ MyPlugin.cpp
     #include <QMenu>
     
     namespace MyPlugin {
-    
-    MyPlugin::MyPlugin() : menu_(nullptr) {
-    }
-    
-    MyPlugin::~MyPlugin() = default;
-    
+       
     QMenu *MyPlugin::menu(QWidget *parent = 0) {
         if(!menu_) {
             menu_ = new QMenu(tr("My Plugin"), parent);
-            menu_->addAction(tr("Hello"), this, SLOT(show_menu()));
+            menu_->addAction(tr("Hello"), this, SLOT(showMenu()));
         }
         return menu_;
     }
     
-    void MyPlugin::show_menu() {
+    void MyPlugin::showMenu() {
         QMessageBox::information(0, tr("Hello World"), tr("My First Plugin"));
     }
       
