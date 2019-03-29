@@ -44,7 +44,7 @@ MyPlugin.h
         Q_CLASSINFO("url", "https://github.com/eteran");
     
     public:
-        MyPlugin() = defgault;
+        MyPlugin() = default;
         virtual ~MyPlugin() override = default;
     
     public:
