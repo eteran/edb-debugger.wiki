@@ -2,13 +2,13 @@
 Style Guide
 ===========
 
-Here you will find the style guide for edb. If you are considering submitting a PR, please do you best to meet this guidelines. It is worth noting that edb has been in development for a while now, and has had its style change over time, and therefore is currently is non-compliant with this guide and that we are working to resolve that.
+Here you will find the style guide for edb. If you are considering submitting a PR, please do you best to meet these guidelines. It is worth noting that edb has been in development for a while now, and has had its style change over time, and therefore is currently is non-compliant with this guide and that we are working to resolve that.
 
 
 Language Features
 -----------------
 
-edb is written using C++14. We may choose to move on to C++17 some time in the future, but for now, please stick to features that are provided by C++14 only. So long as a feature being used is well supported by both GCC and Clang, unless otherwise noted in the guide, it is acceptable to utilize it.
+edb is written using C++14. We may choose to move on to C++17 sometime in the future, but for now, please stick to features that are provided by C++14 only. So long as a feature being used is well supported by both GCC and Clang, unless otherwise noted in the guide, it is acceptable to utilize it.
 
 Warnings
 --------
@@ -18,7 +18,7 @@ The goal is always to compile without warnings when built with `-std=c++14 -W -W
 Portability
 -----------
 
-Code should be standards compliant and not use compiler extensions (exceptions can be made, but must be wrapped in compiler specific `#ifdef` blocks. Additionally, it should avoid undefined behavior at all times.
+Code should be standards compliant and not use compiler extensions (exceptions can be made, but must be wrapped in compiler-specific `#ifdef` blocks. Additionally, it should avoid undefined behavior at all times.
 
 Namespace `using` directives
 ----------------------------
@@ -50,7 +50,7 @@ Due to ADL, if `N::swap` exists, it will be preferred over `std::swap` when swap
 `auto` keyword
 ----------------------------
 
-Use when the type is already obvious on the line of code. Additionally, since iterators all offer similar interfaces for use, and tend to have stupidly long names, auto is a good fit. Additionally, there are some functions which "make" a type (deducing the type from template arguments to avoid explicit specification); auto is good for these as well.
+Use when the type is already obvious on the line of code. Additionally, since iterators all offer similar interfaces for use, and tend to have stupidly long names, `auto` is a good fit. Additionally, there are some functions which "make" a type (deducing the type from template arguments to avoid explicit specification); auto is good for these as well.
 
     auto it = c.begin();             // GOOD, works for any container and we all know that it's an iterator
     auto p = new T();                // GOOD, we know p is of type T*, no need to write it twice
@@ -139,3 +139,12 @@ Binary operators should have space on both sides.
     --x;           // GOOD
     x++;           // GOOD
     a = b + c * 10 // GOOD
+
+Naming
+--------------------------------------------
+
+There is a lot of inconsistency in the codebase that has developed over the years as personal tastes, conventions, and best practices have evoled over the years. So while the code does not currently obey these, this is what I'd like to move the code towards in the future:
+
+* Class Names - Should follow `PascalCase`
+* Member Functions - Should follow `camelCase`
+* Private Member Variables - Should follow `camelCase`, but with a trailing underscore.
