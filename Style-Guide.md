@@ -146,5 +146,25 @@ Naming
 There is a lot of inconsistency in the codebase that has developed over the years as personal tastes, conventions, and best practices have evoled over the years. So while the code does not currently obey these, this is what I'd like to move the code towards in the future:
 
 * Class Names - Should follow `PascalCase`
+    
+        class MyClass {};
+
 * Member Functions - Should follow `camelCase`
+
+        class MyClass {
+        public:
+            void myFunction() const;
+        };
+
 * Private Member Variables - Should follow `camelCase`, but with a trailing underscore.
+
+
+        class MyClass {
+            // ...
+        private:
+            int memberVariable_;
+        };
+
+* Free functions - Should follow `snake_case`.
+
+        void my_free_function() {}
