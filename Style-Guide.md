@@ -168,3 +168,5 @@ There is a lot of inconsistency in the codebase that has developed over the year
 * Free functions - Should follow `snake_case`.
 
         void my_free_function() {}
+
+* Deviation from this style is permitted for code which is trying to be compatible with existing APIs found in the standard library.
