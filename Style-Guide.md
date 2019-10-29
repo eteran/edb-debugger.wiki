@@ -149,7 +149,7 @@ Virtual functions should have exactly one of `virtual`, `override`, `final`.
         virtual void bar(); // GOOD
     }
 
-    struct Baz {
+    struct Baz : Foo {
         void bar() override; // GOOD
         void bar() final;    // GOOD
         virtual void bar() override; // BAD "virtual" is redundant when "override" is here
