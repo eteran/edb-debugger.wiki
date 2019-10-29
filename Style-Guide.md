@@ -140,6 +140,22 @@ Binary operators should have space on both sides.
     x++;           // GOOD
     a = b + c * 10 // GOOD
 
+Virtual Functions
+--------------------------------------------
+
+Virtual functions should have exactly one of `virtual`, `override`, `final`.
+
+    struct Foo {
+        virtual void bar(); // GOOD
+    }
+
+    struct Baz {
+        void bar() override; // GOOD
+        void bar() final;    // GOOD
+        virtual void bar() override; // BAD "virtual" is redundant when "override" is here
+        virtual void bar() final;    // BAD "virtual" is redundant when "final" is here
+    }
+
 Naming
 --------------------------------------------
 
