@@ -208,8 +208,8 @@ There is a lot of inconsistency in the codebase that has developed over the year
 
 * Constant Expressions - Should follow `PascalCase`, with Acronyms only having the first letter capitalized.
 
-    enum { SomeConstant = 42 };
-    constexpr int AnotherConstant = 42;
+        enum { SomeConstant = 42 };
+        constexpr int AnotherConstant = 42;
 
 * Local variables, and parameters are currently inconsistent, there will be a rule reflecting this soon.
 
