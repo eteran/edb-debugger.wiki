@@ -140,6 +140,21 @@ Binary operators should have space on both sides.
     x++;           // GOOD
     a = b + c * 10 // GOOD
 
+Indentation
+--------------------------------------------
+
+Indent with tabs, align with spaces.
+
+Spacing
+--------------------------------------------
+
+control flow keywords should be followed by a space.
+
+    if(x)     // BAD
+    if (x)    // GOOD
+    for (;;)  // GOOD
+    while (x) // GOOD
+
 Virtual Functions
 --------------------------------------------
 
