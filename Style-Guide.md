@@ -174,11 +174,13 @@ Virtual functions should have exactly one of `virtual`, `override`, `final`.
 Naming
 --------------------------------------------
 
-There is a lot of inconsistency in the codebase that has developed over the years as personal tastes, conventions, and best practices have evoled over the years. So while the code does not currently obey these, this is what I'd like to move the code towards in the future:
+There is a lot of inconsistency in the codebase that has developed over the years as personal tastes, conventions, and best practices have evolved over the years. So while the code does not currently obey these, this is what I'd like to move the code towards in the future:
 
-* Class Names - Should follow `PascalCase`
+* Class Names - Should follow `PascalCase`, with Acronyms only having the first letter capitalized.
     
-        class MyClass {};
+        class MyClass {};    // GOOD
+        class HTMLReader {}; // BAD
+        class HtmlReader {}; // GOOD
 
 * Member Functions - Should follow `camelCase`
 
@@ -199,5 +201,16 @@ There is a lot of inconsistency in the codebase that has developed over the year
 * Free functions - Should follow `snake_case`.
 
         void my_free_function() {}
+
+* Macros - `ALL_CAPS`, words separated by underscored
+
+        #define MY_MACRO 1234
+
+* Constant Expressions - Should follow `PascalCase`, with Acronyms only having the first letter capitalized.
+
+    enum { SomeConstant = 42 };
+    constexpr int AnotherConstant = 42;
+
+* Local variables, and parameters are currently inconsistent, there will be a rule reflecting this soon.
 
 * Deviation from this style is permitted for code which is trying to be compatible with existing APIs found in the standard library.
