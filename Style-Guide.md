@@ -214,3 +214,17 @@ There is a lot of inconsistency in the codebase that has developed over the year
 * Local variables, and parameters are currently inconsistent, there will be a rule reflecting this soon.
 
 * Deviation from this style is permitted for code which is trying to be compatible with existing APIs found in the standard library.
+
+File Scoped Global Variable and Functions 
+--------------------------------------------
+
+Any variables which exist at file scope should be placed in an anonymous namespace as opposed to using the `static` keyword.
+
+        static int a = 5;     // BAD
+        static int foo_bar(); // BAD
+
+        // GOOD
+        namespace {
+            int a = 5;
+            int foo_bar();
+        }
