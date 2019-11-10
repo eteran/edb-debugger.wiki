@@ -8,18 +8,30 @@ of the disassembly which looks like this:
   
 Valid categories are:
   
-	register
+	address
+	alternating_byte
+	arithmetic
+	brackets
+	comma
+	comparison
 	constant
-	ptr
-	prefix
+	data
+	data_xfer
+	filling
 	flow_ctrl
 	function
-	stack
-	comparison
-	data_xfer
-	arithmetic
+	invalid_instruction
 	logic
+	non_printing_character
+	operator
+	prefix
+	ptr
+	register
 	shift
+	stack
+	system
+	taken_jump
+
 	
 Valid properties are:
   
@@ -42,7 +54,8 @@ the full details.
 `weight` is on a scale of `0` to `99`. `50` being normal and `75` being bold.
   
 `italic` and `underline` are typical boolean values.
-  
+
+Not all values respect all properties.  
 
 ## Example (this will give the default look):
   
