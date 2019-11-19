@@ -228,3 +228,19 @@ Any variables which exist at file scope should be placed in an anonymous namespa
             int a = 5;
             int foo_bar();
         }
+
+Include Guards
+---------------------------------------
+
+We use the traditional macro-based include guard. The format we use is:
+
+`{OPTIONAL_PREFIX}_{FILE_BASENAME}_{FILE_SUFFIX}_{DATESTRING}_`
+
+in all upper case. Where the file's basename is changed from `CamelCase` to `UPPER_SNAKE_CASE`. So given a file named `MyAwesomeFile.h`, the include guards would look like this:
+
+    #ifndef MY_AWESOME_FILE_H_20191119_
+    #define MY_AWESOME_FILE_H_20191119_
+
+    // .. header contents
+
+    #endif
