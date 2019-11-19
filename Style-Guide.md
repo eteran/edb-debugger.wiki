@@ -244,3 +244,5 @@ in all upper case. Where the file's basename is changed from `CamelCase` to `UPP
     // .. header contents
 
     #endif
+
+The optional prefix is used to avoid name collisions (unlikely due to the date suffix, but it happens). A good candidate would be an `UPPER_SNAKE_CASE` version of part of the path for the file or plugin name.
