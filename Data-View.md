@@ -1,4 +1,4 @@
-[[img/edb_data.png]]
+[[img/edb_data.png|alt=Screenshot]]
 
 The data dump tab is a general hex decimal data viewer. It is very similar to the [[Stack View]].
 
