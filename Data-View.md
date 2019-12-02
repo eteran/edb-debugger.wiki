@@ -1,4 +1,4 @@
-![Screenshot](https://raw.githubusercontent.com/eteran/edb-debugger/master/doc/img/edb_data.png)
+![Screenshot](https://raw.githubusercontent.com/eteran/edb-debugger.wiki/master/img/edb_data.png)
 
 The data dump tab is a general hex decimal data viewer. It is very similar to the [[Stack View]].
 
