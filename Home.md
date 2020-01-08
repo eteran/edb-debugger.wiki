@@ -1,5 +1,8 @@
 
 * [[Compiling]]
+* * [[Compiling (Debian)]]
+* * [[Compiling (Ubuntu)]]
+* * [[Compiling (Fedora)]]
 * [[Installing]]
 
 # Usage
