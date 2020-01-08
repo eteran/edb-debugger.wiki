@@ -37,3 +37,5 @@
 * SymbolViewer
 
 ## Writing Your Own
+
+See [[Plugin Development]]
