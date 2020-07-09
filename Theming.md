@@ -11,7 +11,7 @@ Valid categories are:
 	address
 	alternating_byte
 	arithmetic
-        badge
+	badge
 	brackets
 	comma
 	comparison
