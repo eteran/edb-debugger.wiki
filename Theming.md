@@ -11,6 +11,7 @@ Valid categories are:
 	address
 	alternating_byte
 	arithmetic
+        badge
 	brackets
 	comma
 	comparison
@@ -20,7 +21,6 @@ Valid categories are:
 	filling
 	flow_ctrl
 	function
-	invalid_instruction
 	logic
 	non_printing_character
 	operator
