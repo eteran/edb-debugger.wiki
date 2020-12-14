@@ -1,6 +1,6 @@
 There are 3 built-in themes for edb:
 
-* System - provides the default look for edb using the window color scheme of your system settings
+* System - provides the default look for edb using the window color scheme of your system settings.
 * Dark - a built-in theme that forces all aspects of edb to be in dark mode regardless of your system settings. 
 * Light - a built-in theme that forces all aspects of edb to be in light mode regardless of your system settings.
 
