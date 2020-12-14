@@ -1,49 +1,109 @@
-There is no UI for modifying themes (yet), but you can set them up in the 
-config file (`~/.config/codef00.com/edb.conf`) manually. Basically there is a
-"`[Theme]`" section which gets read on startup (a change will need a restart
-to take effect). In this section there are many settings that affect the look 
-of the disassembly which looks like this:
+There are 3 built-in themes for edb:
 
-	theme.<category>.<property>=<value>
-  
-Valid categories are:
-  
-	address
-	alternating_byte
-	arithmetic
-	badge
-	brackets
-	comma
-	comparison
-	constant
-	data
-	data_xfer
-	filling
-	flow_ctrl
-	function
-	logic
-	non_printing_character
-	operator
-	prefix
-	ptr
-	register
-	shift
-	stack
-	system
-	taken_jump
+* System - provides the default look for edb using the window color scheme of your system settings
+* Dark - a built-in theme that forces all aspects of edb to be in dark mode regardless of your system settings. 
+* Light - a built-in theme that forces all aspects of edb to be in light mode regardless of your system settings.
 
-	
-Valid properties are:
+In addition, any `.ini` files in the `themes` subdirectory of the config directory (`~/.config/codef00.com/themes/`) will be available for selection.
+
+Theme files may have any valid filename and are ordinary `.ini` files, and **should** have two sections: `[Meta]` and `[Theme]`. The "Meta" section allows the author to provide a name for the theme which will be displayed in the Options dialog.
+
+```
+[Meta]
+name=My Dark Theme
+```
+
+Next, using the `[Theme]` section, you can customize nearly any aspect of edb with the following key/value syntax
+
+```
+<object>.<property>=<value>
+```
+ 
+Valid objects are:
+
+```
+address
+alternating_byte
+arithmetic
+badge
+brackets
+comma
+comparison
+constant
+data
+data_xfer
+filling
+flow_ctrl
+function
+logic
+non_printing_character
+operator
+prefix
+ptr
+register
+shift
+stack
+system
+taken_jump
+```
+
+Valid properties for non-"palette" objects are:
   
-	foreground
-	background
-	weight
-	italic
-	underline
+```
+foreground
+background
+weight
+italic
+underline
+```
+
+Additionally, you can set the application-wide color palette with the following entries:
+
+```
+palette.alternatebase.disabled
+palette.alternatebase
+palette.base.disabled
+palette.base
+palette.brighttext.disabled
+palette.brighttext
+palette.button.disabled
+palette.button
+palette.buttontext.disabled
+palette.buttontext
+palette.dark.disabled
+palette.dark
+palette.highlight.disabled
+palette.highlight
+palette.highlightedtext.disabled
+palette.highlightedtext
+palette.light.disabled
+palette.light
+palette.link.disabled
+palette.link
+palette.linkvisited.disabled
+palette.linkvisited
+palette.mid.disabled
+palette.mid
+palette.midlight.disabled
+palette.midlight
+palette.shadow.disabled
+palette.shadow
+palette.text.disabled
+palette.text
+palette.tooltipbase.disabled
+palette.tooltipbase
+palette.tooltiptext.disabled
+palette.tooltiptext
+palette.window.disabled
+palette.window
+palette.windowtext.disabled
+palette.windowtext
+
+```
   
 ## NOTES:
   
-You may omit any property, which will yield the default value look for that property.
+You may omit any property, which will simply inherit from the "System" theme for that property.
   
 `foreground` and `background` are colors, this is a string which can be
 anything you can pass to a `QColor(const char *)` constructor. So, it can
@@ -55,153 +115,142 @@ See the Qt documentation for the full details.
   
 `italic` and `underline` are typical boolean values.
 
-Not all values respect all properties.  
-
-## Example (this will give the default look):
+## Example (this is a complete dark theme for edb):
   
-	[Theme]
-	theme.register.foreground=red
-	theme.register.background=transparent
-	theme.register.weight=75
-	theme.register.italic=false
-	theme.register.underline=false
-	theme.constant.foreground=black
-	theme.constant.background=transparent
-	theme.constant.weight=50
-	theme.constant.italic=false
-	theme.constant.underline=false
-	theme.ptr.foreground=darkGreen
-	theme.ptr.background=transparent
-	theme.ptr.weight=50
-	theme.ptr.italic=false
-	theme.ptr.underline=false
-	theme.prefix.foreground=black
-	theme.prefix.background=transparent
-	theme.prefix.weight=75
-	theme.prefix.italic=false
-	theme.prefix.underline=false
-	theme.flow_ctrl.foreground=blue
-	theme.flow_ctrl.background=yellow
-	theme.flow_ctrl.weight=50
-	theme.flow_ctrl.italic=false
-	theme.flow_ctrl.underline=false
-	theme.function.foreground=blue
-	theme.function.background=yellow
-	theme.function.weight=50
-	theme.function.italic=false
-	theme.function.underline=false
-	theme.stack.foreground=blue
-	theme.stack.background=transparent
-	theme.stack.weight=50
-	theme.stack.italic=false
-	theme.stack.underline=false
-	theme.comparison.foreground=blue
-	theme.comparison.background=transparent
-	theme.comparison.weight=50
-	theme.comparison.italic=false
-	theme.comparison.underline=false
-	theme.data_xfer.foreground=blue
-	theme.data_xfer.background=transparent
-	theme.data_xfer.weight=50
-	theme.data_xfer.italic=false
-	theme.data_xfer.underline=false
-	theme.arithmetic.foreground=blue
-	theme.arithmetic.background=transparent
-	theme.arithmetic.weight=50
-	theme.arithmetic.italic=false
-	theme.arithmetic.underline=false
-	theme.logic.foreground=blue
-	theme.logic.background=transparent
-	theme.logic.weight=50
-	theme.logic.italic=false
-	theme.logic.underline=false
-	theme.shift.foreground=blue
-	theme.shift.background=transparent
-	theme.shift.weight=50
-	theme.shift.italic=false
-	theme.shift.underline=false
-	theme.system.foreground=blue
-	theme.system.background=transparent
-	theme.system.weight=75
-	theme.system.italic=false
-	theme.system.underline=false
+```
+[Meta]
+name=My Dark Theme
 
-## Dark Theme (Thanks Кирилл Бабанов!)
+[Theme]
+address.foreground=#ba86c0
+alternating_byte.foreground=grey
+arithmetic.background=transparent
+arithmetic.foreground=#569cd6
+arithmetic.italic=false
+arithmetic.underline=false
+arithmetic.weight=50
+badge.background=blue
+badge.foreground=white
+brackets.background=transparent
+brackets.foreground=#b5cea8
+brackets.italic=false
+brackets.underline=false
+brackets.weight=75
+comma.background=transparent
+comma.foreground=#b5cea8
+comma.italic=false
+comma.underline=false
+comma.weight=75
+comparison.background=transparent
+comparison.foreground=#569cd6
+comparison.italic=false
+comparison.underline=false
+comparison.weight=50
+constant.background=transparent
+constant.foreground=#ce7b48
+constant.italic=false
+constant.underline=false
+constant.weight=50
+data.background=transparent
+data.foreground=white
+data.italic=false
+data.underline=false
+data.weight=50
+data_xfer.background=transparent
+data_xfer.foreground=#569cd6
+data_xfer.italic=false
+data_xfer.underline=false
+data_xfer.weight=50
+filling.foreground=gray
+flow_ctrl.background=transparent
+flow_ctrl.foreground=green
+flow_ctrl.italic=false
+flow_ctrl.underline=false
+flow_ctrl.weight=100
+function.background=transparent
+function.foreground=green
+function.italic=false
+function.underline=false
+function.weight=100
+logic.background=transparent
+logic.foreground=#569cd6
+logic.italic=false
+logic.underline=false
+logic.weight=50
+non_printing_character.foreground=#569cd6
+operator.background=transparent
+operator.foreground=#ce7b48
+operator.italic=false
+operator.underline=false
+operator.weight=50
+palette.alternatebase.disabled=#ff2f3338
+palette.alternatebase=#ff31363b
+palette.base.disabled=#ff212427
+palette.base=#ff232629
+palette.brighttext.disabled=#ffffffff
+palette.brighttext=#ffffffff
+palette.button.disabled=#ff2f3338
+palette.button=#ff31363b
+palette.buttontext.disabled=#ff6e7275
+palette.buttontext=#ffeff0f1
+palette.dark.disabled=#ff1b1e21
+palette.dark=#ff1d2023
+palette.highlight.disabled=#ff2f3338
+palette.highlight=#ff3daee9
+palette.highlightedtext.disabled=#ff6e7275
+palette.highlightedtext=#ffeff0f1
+palette.light.disabled=#ff444b51
+palette.light=#ff464d54
+palette.link.disabled=#ff234257
+palette.link=#ff2980b9
+palette.linkvisited.disabled=#ff404648
+palette.linkvisited=#ff7f8c8d
+palette.mid.disabled=#ff292d32
+palette.mid=#ff2b3034
+palette.midlight.disabled=#ff3a4046
+palette.midlight=#ff3c4248
+palette.shadow.disabled=#ff141618
+palette.shadow=#ff151719
+palette.text.disabled=#ff65686a
+palette.text=#ffeff0f1
+palette.tooltipbase.disabled=#ff31363b
+palette.tooltipbase=#ff31363b
+palette.tooltiptext.disabled=#ffeff0f1
+palette.tooltiptext=#ffeff0f1
+palette.window.disabled=#ff2f3338
+palette.window=#ff31363b
+palette.windowtext.disabled=#ff6e7275
+palette.windowtext=#ffeff0f1
+prefix.background=transparent
+prefix.foreground=#ce7b48
+prefix.italic=false
+prefix.underline=false
+prefix.weight=75
+ptr.background=transparent
+ptr.foreground=darkGreen
+ptr.italic=false
+ptr.underline=false
+ptr.weight=50
+register.background=transparent
+register.foreground=darkgreen
+register.italic=false
+register.underline=false
+register.weight=75
+shift.background=transparent
+shift.foreground=#569cd6
+shift.italic=false
+shift.underline=false
+shift.weight=50
+stack.background=transparent
+stack.foreground=#569cd6
+stack.italic=false
+stack.underline=false
+stack.weight=50
+system.background=transparent
+system.foreground=#569cd6
+system.italic=false
+system.underline=false
+system.weight=75
+taken_jump.foreground=red
 
-	[Theme]
-	theme.address.foreground=#ffcccb
-	theme.alternating_byte.foreground=lightBlue
-	theme.arithmetic.background=transparent
-	theme.arithmetic.foreground=#00FF00
-	theme.arithmetic.italic=false
-	theme.arithmetic.underline=false
-	theme.arithmetic.weight=50
-	theme.brackets.foreground=#add8e6
-	theme.comma.foreground=#add8e6
-	theme.comparison.background=transparent
-	theme.comparison.foreground=#00FF00
-	theme.comparison.italic=false
-	theme.comparison.underline=false
-	theme.comparison.weight=50
-	theme.constant.background=transparent
-	theme.constant.foreground=#D7D7D7
-	theme.constant.italic=false
-	theme.constant.underline=false
-	theme.constant.weight=50
-	theme.data.foreground=#ffcccb
-	theme.data_xfer.background=transparent
-	theme.data_xfer.foreground=#00FF00
-	theme.data_xfer.italic=false
-	theme.data_xfer.underline=false
-	theme.data_xfer.weight=50
-	theme.filling.foreground=gray
-	theme.flow_ctrl.background=transparent
-	theme.flow_ctrl.foreground=#FFFF00
-	theme.flow_ctrl.italic=false
-	theme.flow_ctrl.underline=false
-	theme.flow_ctrl.weight=50
-	theme.function.background=transparent
-	theme.function.foreground=#FFFF00
-	theme.function.italic=false
-	theme.function.underline=false
-	theme.function.weight=50
-	theme.invalid_instruction.foreground=#ffcccb
-	theme.logic.background=transparent
-	theme.logic.foreground=#00FF00
-	theme.logic.italic=false
-	theme.logic.underline=false
-	theme.logic.weight=50
-	theme.non_printing_character.foreground=pink
-	theme.operator.foreground=#add8e6
-	theme.prefix.background=transparent
-	theme.prefix.foreground=green
-	theme.prefix.italic=false
-	theme.prefix.underline=false
-	theme.prefix.weight=75
-	theme.ptr.background=transparent
-	theme.ptr.foreground=#FFFF00
-	theme.ptr.italic=false
-	theme.ptr.underline=false
-	theme.ptr.weight=50
-	theme.register.background=transparent
-	theme.register.foreground=#00FFFF
-	theme.register.italic=false
-	theme.register.underline=false
-	theme.register.weight=75
-	theme.shift.background=transparent
-	theme.shift.foreground=#00FF00
-	theme.shift.italic=false
-	theme.shift.underline=false
-	theme.shift.weight=50
-	theme.stack.background=transparent
-	theme.stack.foreground=#00FF00
-	theme.stack.italic=false
-	theme.stack.underline=false
-	theme.stack.weight=50
-	theme.system.background=transparent
-	theme.system.foreground=#00FF00
-	theme.system.italic=false
-	theme.system.underline=false
-	theme.system.weight=75
-	theme.taken_jump.foreground=green
-
+```
