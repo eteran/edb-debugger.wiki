@@ -4,7 +4,7 @@ For Fedora 33
 ================
 
     # install dependencies
-    sudo dnf install git make gcc gcc-c++ boost-devel cmake capstone-devel qt5-qtbase-devel qt5-qtsvg qt5-qtsvg-devel qt5-qtxmlpatterns qt5-qtxmlpatterns-devel qt5-qtbase-devel
+    sudo dnf install git make gcc gcc-c++ boost-devel cmake capstone-devel qt5-qtbase-devel qt5-qtsvg qt5-qtsvg-devel qt5-qtxmlpatterns qt5-qtxmlpatterns-devel
 
     # build and run edb
     git clone --recursive https://github.com/eteran/edb-debugger.git
