@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 
-## Can use EDB on Linux to debug or analyze Windows executables?
+## Can I use EDB on Linux to debug or analyze Windows executables?
 
 No. EDB is not a static analyzer and actually requires the host OS to be able to load and execute the code. From there, EDB will debug that **running** process. Since Linux cannot run Windows executables, neither can EDB.
 
