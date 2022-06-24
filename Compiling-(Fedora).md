@@ -1,5 +1,23 @@
 If you would like to install system wide instead of running from the build directory, please read [[Installing]]
 
+For Fedora 35
+================
+
+    # install dependencies
+    sudo dnf install git make gcc gcc-c++ boost-devel cmake capstone-devel qt5-qtbase-devel qt5-qtsvg qt5-qtsvg-devel qt5-qtxmlpatterns qt5-qtxmlpatterns-devel graphviz-devel
+
+    # ensure PKG_CONFIG_PATH is set
+    export PKG_CONFIG_PATH=/usr/lib64/pkgconfig
+
+    # build and run edb
+    git clone --recursive https://github.com/eteran/edb-debugger.git
+    cd edb-debugger
+    mkdir build
+    cd build
+    cmake ..
+    make
+    ./edb
+
 For Fedora 33
 ================
 
