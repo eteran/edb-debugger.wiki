@@ -7,7 +7,6 @@ Compiling edb is generally quite simple. edb currently depends on the following 
 Dependency                                  | Version Required
 ------------------------------------------- | ----------------
 [Qt](http://www.qt.io/)                     | ≥ 5.2
-[Boost](http://boost.org) (Headers Only)    | ≥ 1.35
 [Capstone](http://www.capstone-engine.org/) | ≥ 3.0
 [Graphviz](http://www.graphviz.org/)        | ≥ 2.38.0 (Optional)
 [double-conversion](https://github.com/google/double-conversion)  | ≥ 2.0.1 (optional)
