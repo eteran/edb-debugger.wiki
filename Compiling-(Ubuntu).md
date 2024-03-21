@@ -11,7 +11,6 @@ sudo apt-get install         \
     cmake                    \
     build-essential          \
     libdouble-conversion-dev \
-    libboost-dev             \
     libqt5xmlpatterns5-dev   \
     qtbase5-dev              \
     qt5-qmake                \
