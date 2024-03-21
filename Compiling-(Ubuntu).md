@@ -15,6 +15,7 @@ sudo apt-get install         \
     libqt5xmlpatterns5-dev   \
     qtbase5-dev              \
     qt5-qmake                \
+    qttools5-dev             \
     libqt5svg5-dev           \
     libgraphviz-dev          \
     libcapstone-dev          \
