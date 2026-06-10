@@ -10,7 +10,6 @@ Dependency                                  | Version Required
 [Capstone](http://www.capstone-engine.org/) | ≥ 3.0
 [Graphviz](http://www.graphviz.org/)        | ≥ 2.38.0 (Optional)
 [double-conversion](https://github.com/google/double-conversion)  | ≥ 2.0.1 (optional)
-[gdtoa-desktop](https://github.com/10110111/gdtoa-desktop)        | ≥ 0.1.20180730 (optional, x86/x86_64 only)
 
 Many distributions already have packages that satisfy these.
 
